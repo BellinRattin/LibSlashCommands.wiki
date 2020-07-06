@@ -35,7 +35,8 @@ In this library, when used as parameter of a function, is to be understood as on
 ***
 
 ### Other(s)
-The word(s) after the argument. (i.e. /command argument **other1 other2**). If exists will be passed to the handler as first argument as a table
+The word(s) after the argument. (i.e. /command argument **other1 other2**).  
+If exists will be passed to the argument handler as first argument as a table
 `{"argument1", "argument2"}`
 
 ***
