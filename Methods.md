@@ -1,4 +1,4 @@
-## NewSlashCommand or NewSC
+## NewSlashCommand
 Method to create a new Slash Command object.  
 All arguments are optional and can be added with the object methods later.
 
