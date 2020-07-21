@@ -3,7 +3,8 @@
 for when you need the slash command to do one easy task
 
 
-ONE COMMANDS `/testaddon`
+ONE COMMANDS  
+`/testaddon`
 
 ```
 local LSC = LibStub("LibSlashCommands-1.0")
@@ -11,7 +12,8 @@ LSC:NewSimpeSlashCommand(/testaddon", function() --do stuff here-- end)
 ```
 
 
-ONE COMMAND WITH TWO ALIASES `/testaddon and /testadd`
+ONE COMMAND WITH TWO ALIASES  
+`/testaddon or /testadd`
 ```
 local LSC = LibStub("LibSlashCommands-1.0")
 
@@ -22,7 +24,7 @@ LSC:NewSimpeSlashCommand({"/testaddon","/testadd"}, handler)
 ```
 
 
-TWO COMMANDS (ONE WITH TWO ALIASES) THAT DO DIFFERENT THINGS
+TWO COMMANDS (ONE WITH TWO ALIASES) THAT DO DIFFERENT THINGS  
 `/testaddonstart (or /tastart) and /testaddonstop `
 
 ```
@@ -34,8 +36,8 @@ end
 local funcion handlerStop()
 	-- do stuff here
 end
-LSC:NewSimpeSlashCommand({"/testaddonstart","/tastart"}, handlerStart)
-LSC:NewSimpeSlashCommand("/testaddonstop", handlerStop)
+LSC:NewSimpeSlashCommand({"/testaddonstart","/tastart"}, handlerStart, "ADDONNAME_START")
+LSC:NewSimpeSlashCommand("/testaddonstop", handlerStop, "ADDONNAME_STOP")
 ```
 
 ***
