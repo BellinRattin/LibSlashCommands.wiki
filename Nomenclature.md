@@ -42,7 +42,7 @@ If exists will be passed to the argument handler as first argument as a table
 ***
 
 ### Identifier
-An unique name for the slash command, a common convention is ADDONNAME (the name of the addon, all uppercase) if there is only one slash command, or ADDONNAME_COMMANDNAME if you have multiple commands 
+An unique name for the slash command, a common convention is ADDONNAME (the name of the addon, all uppercase) if there is only one slash command, or ADDONNAME_COMMANDNAME if you have multiple commands   
 In this library there are two cases:
 * one slash command. In this case, if not provided, the identifier will be the addon name
 * multiple slash commands. In this case the identifers are needed.
