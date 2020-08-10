@@ -1,5 +1,5 @@
 ***
-**NewSimpleSlashCommand**  
+**NewSimpleSlashCommand or NewSimple**  
 for when you need the slash command to do one easy task
 
 
@@ -7,15 +7,15 @@ ONE COMMANDS
 `/testaddon`
 
 ```
-local LSC = LibStub("LibSlashCommands-1.0")
-LSC:NewSimpeSlashCommand(/testaddon", function() --do stuff here-- end)
+local LSC = LibStub("LibSlashCommands")
+LSC:NewSimpeSlashCommand("/testaddon", function() --do stuff here-- end)
 ```
 
 
 ONE COMMAND WITH TWO ALIASES  
 `/testaddon or /testadd`
 ```
-local LSC = LibStub("LibSlashCommands-1.0")
+local LSC = LibStub("LibSlashCommands")
 
 local funcion handler()
 	-- do stuff here
@@ -28,7 +28,7 @@ TWO COMMANDS (ONE WITH TWO ALIASES) THAT DO DIFFERENT THINGS
 `/testaddonstart (or /tastart) and /testaddonstop `
 
 ```
-local LSC = LibStub("LibSlashCommands-1.0")
+local LSC = LibStub("LibSlashCommands")
 
 local funcion handlerStart()
 	-- do stuff here
@@ -45,27 +45,31 @@ LSC:NewSimpeSlashCommand("/testaddonstop", handlerStop, "ADDONNAME_STOP")
 **NewSlashCommand**  
 More structured command, for when you need the slash command to do complex things with multiple arguments
 ```
-local LSC = LibStub("LibSlashCommands-1.0")
+local LSC = LibStub("LibSlashCommands")
 
-local handler_one(msg, editBox)
+
+local function handler_two(others)
 	-- do stuff here
 end
-local handler_two(msg, editBox)
-	-- do stuff here
-end
-local handler_no(msg, editBox)
-	-- do stuff here
-end
-local handler_wrong(msg, editBox)
+local function handler_no(msg, editBox)
 	-- do stuff here
 end
 
-local sc = LSC:NewSlashCommand()
-sc:AddIdentifier("TestAddon") 		-- unique identifier of the slash command
-sc:AddAlias("/testaddon")		-- the command itself
-sc:AddArgument("one", handler_one)	-- add an argument to the command (i.e /testaddon one)
-sc:AddArgument("two", handler_two)	-- add another argument           (i.e /testaddon two)
-sc:AddNoArgument(handler_no)		-- for when the command is called without arguments
-sc:AddWrongArgument(handler_wrong)      -- for when the command is called with an argument that does not exist
-sc:Done()				-- all done! 
+local description = {
+["identifier"] = "TEstAddon",
+["aliases"] = "testaddon",
+["arguments"] = {
+    ["one"] = function(others) --do_stuff_here end,
+    ["two"] = handler_two,
+    },
+["noArgument"] = handler_no,
+["wrongArgument"] = function(others) --do_stuff_here end,
+}
+LSC:NewSlashCommand{description}
+
+identifier	-- [optional] unique identifier of the slash command
+aliases		-- [at least one] the command itself (and it's aliases)
+arguments       -- [optional] list of arguments and relative handlers
+wrongArgument   -- [optional] for when the command is called with an argument that does not exist
+noArgument	-- [needed/optional if arguments]for when the command is called without arguments
 ```
