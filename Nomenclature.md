@@ -18,9 +18,9 @@ if they do the same thing they are are aliases of eachother
 if they do different things they are different commands
 ```
 
-In this library, when used as parameter of a function, is to be understood as one of two possibilities:
+In this library, is to be understood as one of two possibilities:
 * string `"/command"`
-* table of strings `{"/commandA","/commandB"}`  
+* a list of strings `{"/commandA","/commandB"}`  
 
 Can be used with or without the leading /. The library will check if presents and add it otherwise.
 
@@ -28,16 +28,16 @@ Can be used with or without the leading /. The library will check if presents an
 
 ### Argument
 The word after the command. (i.e. /command **argument**).  
-In this library, when used as parameter of a function, is to be understood as one of two possibilities:
-* string `"argument"`
-* table of couple argument-handler (string-function) `{{"argument1",handler1},{"argument2",handler2}}`
-
+In this library, is to be understood as:
+* a table of key-values argument-handler `{["argument1"] = handler1},["argument2"] = handler2}`
+At least one alias is expected
+The key is expected to be a string, while the value a function
 ***
 
 ### Other(s)
 The word(s) after the argument. (i.e. /command argument **other1 other2**).  
-If exist(s) will be passed to the argument handler as first argument in a table
-`{"argument1", "argument2"}`
+If exist(s) will be passed to the argument handler as first argument in a table format
+`{"other1", "other2"}`
 
 ***
 
@@ -46,6 +46,6 @@ An unique name for the slash command, a common convention is ADDONNAME (the name
 In this library there are two cases:
 * one slash command. In this case, if not provided, the identifier will be the addon name
 * multiple slash commands. In this case the identifers are needed.  
-The correct format is a string.
+The expected format is a string.
 
 ***
