@@ -33,25 +33,17 @@ More structured command, for when you need the slash command to do complex thing
 ```
 local LSC = LibStub("LibSlashCommands")
 
-
-local function handler_two(others)
-	-- do stuff here
-end
-local function handler_no(msg, editBox)
-	-- do stuff here
-end
-
 local description = {
-["identifier"] = "TEstAddon",
-["aliases"] = "testaddon",
-["arguments"] = {
-    ["one"] = function(others) --do_stuff_here end,
-    ["two"] = handler_two,
+    identifier = "TEstAddon",
+    aliases = "testaddon",
+    arguments = {
+        one = function(others) --do_stuff_here end,
+        two = function(others) --do_stuff_here end,
     },
-["noArgument"] = handler_no,
-["wrongArgument"] = function(others) --do_stuff_here end,
+    noArgument = function(others) --do_stuff_here end,
+    wrongArgument = function(others) --do_stuff_here end,
 }
-LSC:NewSlashCommand{description}
+LSC:NewSlashCommand(description)
 
 identifier	-- [optional] unique identifier of the slash command
 aliases		-- [at least one] the command itself (and it's aliases)
