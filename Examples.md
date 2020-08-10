@@ -44,10 +44,4 @@ local description = {
     wrongArgument = function(others) --do_stuff_here end,
 }
 LSC:NewSlashCommand(description)
-
-identifier	-- [optional] unique identifier of the slash command
-aliases		-- [at least one] the command itself (and it's aliases)
-arguments       -- [optional] list of arguments and relative handlers
-wrongArgument   -- [optional] for when the command is called with an argument that does not exist
-noArgument	-- [needed/optional if arguments]for when the command is called without arguments
 ```
