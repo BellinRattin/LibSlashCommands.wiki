@@ -21,7 +21,7 @@ local definition = {
     identifier = --something_here,
     aliases = --something_here,
     arguments = {--something_here},
-    wronArgument = --something_here,
+    wrongArgument = --something_here,
     noArgument = --something_here,
 }
 --and create a new slash command
