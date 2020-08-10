@@ -28,7 +28,7 @@ LSC:NewSimpeSlashCommand("/testaddonstop", function() --do_stuff_here end, "ADDO
 
 ***
 
-**NewSlashCommand**  
+**NewSlashCommand or New**  
 More structured command, for when you need the slash command to do complex things with multiple arguments
 ```
 local LSC = LibStub("LibSlashCommands")
