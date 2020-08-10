@@ -12,32 +12,18 @@ LSC:NewSimpeSlashCommand("/testaddon", function() --do stuff here-- end)
 ```
 
 
-ONE COMMAND WITH TWO ALIASES  
-`/testaddon or /testadd`
-```
-local LSC = LibStub("LibSlashCommands")
-
-local funcion handler()
-	-- do stuff here
-end
-LSC:NewSimpeSlashCommand({"/testaddon","/testadd"}, handler)
-```
-
-
-TWO COMMANDS (ONE WITH TWO ALIASES) THAT DO DIFFERENT THINGS  
-`/testaddonstart (or /tastart) and /testaddonstop `
+TWO COMMANDS  THAT DO DIFFERENT THINGS  
+`/testaddonstart  and /testaddonstop `
 
 ```
 local LSC = LibStub("LibSlashCommands")
 
 local funcion handlerStart()
-	-- do stuff here
+	-- do_stuff_here
 end
-local funcion handlerStop()
-	-- do stuff here
-end
-LSC:NewSimpeSlashCommand({"/testaddonstart","/tastart"}, handlerStart, "ADDONNAME_START")
-LSC:NewSimpeSlashCommand("/testaddonstop", handlerStop, "ADDONNAME_STOP")
+
+LSC:NewSimpeSlashCommand("/testaddonstart", handlerStart, "ADDONNAME_START")
+LSC:NewSimpeSlashCommand("/testaddonstop", function() --do_stuff_here end, "ADDONNAME_STOP")
 ```
 
 ***
