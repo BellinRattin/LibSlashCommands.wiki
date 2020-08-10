@@ -21,7 +21,11 @@ The word after the command. (i.e. /command **argument**).
 ### Other(s)
 The word(s) after the argument. (i.e. /command argument **other1 other2**).  
 ***
-### Identifier
+### wrongArgument
+Hadler for when the command is called with an argument that does not exist.
+***
+### noArgument
+Hadler for when the command is called without arguments. 
 ***
 ### Description
 A table containing all the data to create the slash command
@@ -36,7 +40,7 @@ definition = {
 ```
 ```
 identifier      [optional*]      (string)  
-aliases		[at least one]   (string) or (list of strings). With or without the leading /.The library will check if presents and add it otherwise  
+aliases		[at least one]   (string) or (list of strings). With or without the leading /.  
 arguments       [optional]       (table) of key/value (string/function). The argument itself and relative handler. 
 wrongArgument   [optional]       (function)  
 noArgument	[optional**]     (function)   
