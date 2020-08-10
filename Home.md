@@ -23,6 +23,7 @@ local definition = {
     arguments = {--something_here},
     wrongArgument = --something_here,
     noArgument = --something_here,
+    handler = --something_here,
 }
 --and create a new slash command
 LSC:NewSlashCommand(definition)
