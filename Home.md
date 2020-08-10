@@ -15,4 +15,15 @@ Then in your lua file:
 
 ```
 local LSC = LibStub("LibSlashCommands")
-```
+
+-- write a definition for the command
+local definition = {
+    identifier = --something_here,
+    aliases = --something_here,
+    arguments = {--something_here},
+    wronArgument = --something_here,
+    noArgument = --something_here,
+}
+--and create a new slash command
+LSC:NewSlashCommand(definition)
+
