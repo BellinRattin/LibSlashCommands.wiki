@@ -9,7 +9,7 @@ The library audience target is AddOn developers.
 Bootstrap `LibStub` and `LibSlashCommands` in your addon TOC file:
 ```
 Libs\LibStub\LibStub.lua
-Libs\LibSlashCommands-1.0\LibSlashCommands.xml
+Libs\LibSlashCommands\LibSlashCommands.xml
 ```
 Then in your lua file:
 
