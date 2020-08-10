@@ -6,13 +6,13 @@ The library audience target is AddOn developers.
 ***
 
 ### Quick Start
-Bootstrap `LibStub` and `LibSlashCommands-1.0` in your addon TOC file:
+Bootstrap `LibStub` and `LibSlashCommands` in your addon TOC file:
 ```
 Libs\LibStub\LibStub.lua
-Libs\LibSlashCommands-1.0\LibSlashCommands-1.0.xml
+Libs\LibSlashCommands-1.0\LibSlashCommands.xml
 ```
 Then in your lua file:
 
 ```
-local LSC = LibStub("LibSlashCommands-1.0")
+local LSC = LibStub("LibSlashCommands")
 ```
