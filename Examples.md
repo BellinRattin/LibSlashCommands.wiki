@@ -42,6 +42,7 @@ local description = {
     },
     noArgument = function(others) --do_stuff_here end,
     wrongArgument = function(others) --do_stuff_here end,
+    handler = function(others) --do_stuff_here end,
 }
 LSC:NewSlashCommand(description)
 ```
