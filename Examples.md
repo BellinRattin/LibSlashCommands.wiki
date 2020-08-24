@@ -32,17 +32,17 @@ LSC:NewSimpeSlashCommand("/testaddonstop", function() ticker:Cancel() end, "ADDO
 **NewSlashCommand or New**  
 More structured command, for when you need the slash command to do complex things with multiple arguments  
   
-`/testaddon` will print "Slash command created with LibSlashCommands"  
-`/testaddon start X` will start a clocking tick every X seconds  
-`/testaddon stop` will stop the clock  
-`/testaddon X Y` will start a clocking tick every X seconds for Y times  
+`/testaddon (or /ta)` will print "Slash command created with LibSlashCommands"  
+`/testaddon start X (or /ta start X)` will start a clocking tick every X seconds  
+`/testaddon stop (or /ta stop)` will stop the clock  
+`/testaddon X Y (or /ta X Y)` will start a clocking tick every X seconds for Y times  
 ```
 local LSC = LibStub("LibSlashCommands")
 
 local ticker
 local description = {
     identifier = "TeSTAddoN",
-    aliases = "testaddon",
+    aliases = {"testaddon","ta"},
     arguments = {
         start = function(others) ticker = C_Timer.NewTicker(others[1], print("tick"))  end,
         stop = function(others) ticker:Cancel() end,
