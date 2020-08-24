@@ -44,11 +44,11 @@ local description = {
     identifier = "TeSTAddoN",
     aliases = {"testaddon","ta"},
     arguments = {
-        start = function(others) ticker = C_Timer.NewTicker(others[1], print("tick"))  end,
+        start = function(others) ticker = C_Timer.NewTicker(others[1], function() print("ping") end)  end,
         stop = function(others) ticker:Cancel() end,
     },
-    noArgument = function(others) C_Timer.NewTicker(others[1], print("tick"), others[2]) end,
-    handler = function() "Slash command created with LibSlashCommands" end,
+    noArgument = function(others) C_Timer.NewTicker(others[1], function() print("ping") end, others[2]) end,
+    handler = function() print("Slash command created with LibSlashCommands") end,
 }
 LSC:NewSlashCommand(description)
 ```
