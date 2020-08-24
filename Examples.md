@@ -33,9 +33,9 @@ LSC:NewSimpeSlashCommand("/testaddonstop", function() ticker:Cancel() end, "ADDO
 More structured command, for when you need the slash command to do complex things with multiple arguments  
   
 `/testaddon (or /ta)` will print "Slash command created with LibSlashCommands"  
-`/testaddon start X (or /ta start X)` will start a clocking tick every X seconds  
-`/testaddon stop (or /ta stop)` will stop the clock  
-`/testaddon X Y (or /ta X Y)` will start a clocking tick every X seconds for Y times  
+`/testaddon start X (or /ta start X)` will start spamming ping every X seconds  
+`/testaddon stop (or /ta stop)` will stop the ping spam
+`/testaddon X Y (or /ta X Y)` will start spamming ping every X seconds for Y times  
 ```
 local LSC = LibStub("LibSlashCommands")
 
