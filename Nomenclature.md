@@ -39,14 +39,13 @@ definition = {
 }
 ```
 ```
-identifier      [optional*]      (string)  
+identifier      [optional]      (string)  
 aliases		[at least one]   (string) or (list of strings). With or without the leading /.  
-arguments       [optional**]     (table) of key/value (string/function). The argument itself and relative handler. 
-noArgument	[optional**]     (function)  
-handler         [optional**]     (function) 
+arguments       [optional*]     (table) of key/value (string/function). The argument itself and relative handler. 
+noArgument	[optional*]     (function)  
+handler         [optional*]     (function) 
 
-*  needed if there are more than one slash commands in the addon
-** at least one between this three is needed
+* at least one between those three is needed
 
-Other(s) will be passed to the handler as first argument in a table  
+Other(s) will be passed to the function as first argument in a table  
 ```
